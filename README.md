@@ -1,8 +1,7 @@
 # Daily Calorie Tracker CLI
 
 **Project**: Daily Calorie Tracker CLI  
-**Author**: Yash Kaushik  
-**Collaborator**: Vaishali Kaushik  
+**Author**: Yash Kaushik
 **Date**: 2025-10-23  
 **Language**: Python
 
