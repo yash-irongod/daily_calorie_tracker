@@ -1,0 +1,25 @@
+Welcome to the Daily Calorie Tracker!
+This tool helps you log your meals and track total calorie intake.
+
+How many meals? 3
+Enter the name of meal-1: Breakfast
+Enter calories for Breakfast: 1400
+Enter the name of meal-2: Snacks/Lunch
+Enter calories for Snacks/Lunch: 800
+Enter the name of meal-3: Light-Dinner
+Enter calories for Light-Dinner: 600
+
+Enter your daily calorie limit: 2500
+
+WARNING !!: You have exceeded your daily calorie limit!
+
+Meal Name       Calories
+---------------------------
+Breakfast:      1400
+Snacks/Lunch:   800
+Light-Dinner:   600
+---------------------------
+Total:          2800
+Average:        933.3333333333334
+
+Do you want to save this session log to a file? (y/n): n
